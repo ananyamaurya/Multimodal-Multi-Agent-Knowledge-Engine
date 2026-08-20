@@ -1,0 +1,26 @@
+# Ignore Documents and Vector Database
+docs_md/*
+!docs_md/.gitkeep
+docs_md/faiss_index/
+faiss_index/
+
+# Ignore chat session data
+/data/
+sessions.json
+/docs/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+
+# Node/React
+frontend/node_modules/
+frontend/dist/
+
+# Environment variables
+.env
+.env.local
